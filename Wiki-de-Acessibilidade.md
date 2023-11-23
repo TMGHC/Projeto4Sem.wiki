@@ -1,5 +1,4 @@
 1.	Ferramenta Utilizada
-
 Para o relatório foi utilizada a ferramenta de acessibilidade Google Lighthouse. Essa ferramenta utiliza do padrão de acessibilidade WCAG 2.1, padrão internacional para acessibilidade web.
 
 2.	Avaliação
