@@ -1,8 +1,8 @@
-1.	# **Ferramenta Utilizada**
+# 1.	**Ferramenta Utilizada**
 
 Para o relatório foi utilizada a ferramenta de acessibilidade _Google Lighthouse_. Essa ferramenta utiliza do padrão de acessibilidade WCAG 2.1, padrão internacional para acessibilidade web.
 
-2.	# **Avaliação**
+# 2.	**Avaliação**
 
 Com base nas análises realizadas através da ferramenta, obtivemos os seguintes resultados em cada uma das páginas criadas para o projeto:
 
@@ -23,7 +23,7 @@ O retorno de acessibilidade obtido foi de 100% para a página “Integrantes”.
 
 O retorno de acessibilidade obtido foi de 100% para a página “Contato”. O primeiro relatório retornou um problema na rotulação dos formulários, e esse já foi solucionado.
 
-3.	# **Conclusão**
+# 3.	**Conclusão**
 
 Todas as páginas do site seguem os padrões de acessibilidade WCAG 2.1 verificados pela ferramenta _Google Lighthouse_, e todas contam com ordem lógica de tabelamento dos elementos e responsividade. As páginas contam com uma barra de navegação que também segue uma ordem lógica de tabelamento. As imagens, links e ícones possuem legendas e descrições e os formulários estão devidamente rotulados.
 
