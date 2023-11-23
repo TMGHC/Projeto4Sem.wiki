@@ -26,3 +26,5 @@ O retorno de acessibilidade obtido foi de 100% para a página “Contato”. O p
 3.	Conclusão
 
 Todas as páginas do site seguem os padrões de acessibilidade WCAG 2.1 verificados pela ferramenta Google Lighthouse, e todas contam com ordem lógica de tabelamento dos elementos e responsividade. As páginas contam com uma barra de navegação que também segue uma ordem lógica de tabelamento. As imagens, links e ícones possuem legendas e descrições e os formulários estão devidamente rotulados.
+
+Link do Repositório: https://github.com/TMGHC/Projeto4Sem
