@@ -6,20 +6,20 @@ Para o relatório foi utilizada a ferramenta de acessibilidade _Google Lighthous
 
 Com base nas análises realizadas através da ferramenta, obtivemos os seguintes resultados em cada uma das páginas criadas para o projeto:
 
-2.1.	Página “Início” ou “index.html”
+### 2.1.	Página “Início” ou “index.html”
 
 O retorno de acessibilidade obtido foi de 100% para a página “Início”. Os resultados do primeiro relatório apontaram para problemas de contraste entre as cores do fundo da página e das letras, e esse problema já foi solucionado.
 A página corresponde corretamente a navegação utilizando apenas o teclado e esta organizada em ordem lógica de tabelamento.
 
-2.2.	Página “Projeto” ou “projetos.html”
+### 2.2.	Página “Projeto” ou “projetos.html”
 
 O retorno de acessibilidade obtido foi de 100% para a página “Projeto”. Toda a página está de acordo com os padrões WCAG 2.1, nenhuma modificação foi necessária para alcançar a porcentagem.
 
-2.3.	Página “Integrantes” ou “integrantes.html”
+### 2.3.	Página “Integrantes” ou “integrantes.html”
 
 O retorno de acessibilidade obtido foi de 100% para a página “Integrantes”.
 
-2.4.	Página “Contato” ou “contato.html”
+### 2.4.	Página “Contato” ou “contato.html”
 
 O retorno de acessibilidade obtido foi de 100% para a página “Contato”. O primeiro relatório retornou um problema na rotulação dos formulários, e esse já foi solucionado.
 
